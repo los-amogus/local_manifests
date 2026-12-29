@@ -52,7 +52,7 @@
         remote="los-amogus" revision="lineage-24.0" />
     <project path="vendor/motorola/common" name="android_vendor_motorola_common"
         remote="los-amogus" revision="lineage-24.0" />
-    <project path="kernel/motorola/msm-4.14" name="android_kernel_motorola_msm-4.14"
+    <project path="kernel/motorola/msm-4.19" name="android_kernel_motorola_msm-4.19"
         remote="los-amogus" revision="lineage-24.0" />
     <project path="hardware/motorola" name="android_hardware_motorola"
         remote="los-amogus" revision="lineage-24.0" />
