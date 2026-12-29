@@ -43,7 +43,7 @@
 
     <!-- Motorola Common & Amogus (SM6125) -->
     <project path="device/motorola/amogus" name="android_device_motorola_amogus"
-        remote="los-amogus" revision="lineage-24.0" />
+        remote="los-amogus" revision="lineage-24.0_4.19" />
     <project path="device/motorola/common" name="android_device_motorola_common"
         remote="los-amogus" revision="lineage-24.0">
         <linkfile src="hardware/qcom/os_pickup_ext.mk" dest="vendor/qcom/opensource/Android.mk" />
