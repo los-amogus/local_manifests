@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
-    <remote name="los-amogus"
-        fetch="https://github.com/los-amogus/" />
+    <remote name="moto-nicobar"
+        fetch="https://github.com/moto-nicobar/" />
     <remote name="aospa"
         fetch="https://github.com/AOSPA/" />
     <remote name="aospa-vendor"
@@ -31,57 +31,57 @@
 
     <!-- LineageOS / AOSP forks (Android 17 & legacy kernel compat) -->
     <project path="build/soong" name="android_build_soong"
-        groups="pdk,tradefed,sysui-studio" remote="los-amogus" revision="lineage-24.0" />
+        groups="pdk,tradefed,sysui-studio" remote="moto-nicobar" revision="lineage-24.0" />
     <project path="hardware/interfaces" name="android_hardware_interfaces"
-        groups="pdk,sysui-studio" remote="los-amogus" revision="lineage-24.0" />
+        groups="pdk,sysui-studio" remote="moto-nicobar" revision="lineage-24.0" />
     <project path="hardware/lineage/interfaces" name="android_hardware_lineage_interfaces"
-        remote="los-amogus" revision="lineage-24.0" />
+        remote="moto-nicobar" revision="lineage-24.0" />
     <project path="packages/modules/Connectivity" name="android_packages_modules_Connectivity"
-        groups="pdk-cw-fs,pdk-fs" remote="los-amogus" revision="lineage-24.0" />
+        groups="pdk-cw-fs,pdk-fs" remote="moto-nicobar" revision="lineage-24.0" />
     <project path="system/bpf" name="android_system_bpf"
-        groups="pdk" remote="los-amogus" revision="lineage-24.0" />
+        groups="pdk" remote="moto-nicobar" revision="lineage-24.0" />
 
-    <!-- Motorola Common & Amogus (SM6125) -->
-    <project path="device/motorola/amogus" name="android_device_motorola_amogus"
-        remote="los-amogus" revision="lineage-24.0" />
+    <!-- Motorola Common & Nicobar (SM6125) -->
+    <project path="device/motorola/nicobar" name="android_device_motorola_nicobar"
+        remote="moto-nicobar" revision="lineage-24.0" />
     <project path="device/motorola/common" name="android_device_motorola_common"
-        remote="los-amogus" revision="lineage-24.0">
+        remote="moto-nicobar" revision="lineage-24.0">
         <linkfile src="hardware/qcom/os_pickup_ext.mk" dest="vendor/qcom/opensource/Android.mk" />
     </project>
-    <project path="vendor/motorola/amogus" name="android_vendor_motorola_amogus"
-        remote="los-amogus" revision="lineage-24.0" />
+    <project path="vendor/motorola/nicobar" name="android_vendor_motorola_nicobar"
+        remote="moto-nicobar" revision="lineage-24.0" />
     <project path="vendor/motorola/common" name="android_vendor_motorola_common"
-        remote="los-amogus" revision="lineage-24.0" />
+        remote="moto-nicobar" revision="lineage-24.0" />
     <project path="kernel/motorola/msm-4.14" name="android_kernel_motorola_msm-4.14"
-        remote="los-amogus" revision="lineage-24.0" />
+        remote="moto-nicobar" revision="lineage-24.0" />
     <project path="hardware/motorola" name="android_hardware_motorola"
-        remote="los-amogus" revision="lineage-24.0" />
+        remote="moto-nicobar" revision="lineage-24.0" />
 
     <!-- Misc -->
     <project path="device/sony/sepolicy" name="android_device_sony_sepolicy"
-        remote="los-amogus" revision="master" />
+        remote="moto-nicobar" revision="master" />
     <project path="vendor/goodix" name="platform_vendor_goodix"
-        remote="los-amogus" revision="master" />
+        remote="moto-nicobar" revision="master" />
     <project path="vendor/egistec/interfaces" name="platform_vendor_egistec_interfaces"
-        remote="los-amogus" revision="master" />
+        remote="moto-nicobar" revision="master" />
     <project path="vendor/sony/timekeep" name="android_vendor_sony_timekeep"
-        remote="los-amogus" revision="master" />
+        remote="moto-nicobar" revision="master" />
 
     <!-- QCOM Common (AOSPA calcite) -->
     <project path="device/qcom/common" name="android_device_qcom_common"
-        remote="los-amogus" revision="calcite" />
+        remote="moto-nicobar" revision="calcite" />
     <project path="device/qcom/qssi" name="android_device_qcom_qssi"
         remote="aospa" revision="vauxite" />
     <project path="device/qcom/sepolicy_vndr" name="android_device_qcom_sepolicy_vndr"
-        remote="los-amogus" revision="calcite" />
+        remote="moto-nicobar" revision="calcite" />
     <project path="external/fastrpc" name="android_external_fastrpc"
         remote="aospa" revision="calcite" />
     <project path="vendor/qcom/common" name="proprietary_vendor_qcom_common"
-        remote="los-amogus" revision="calcite" />
+        remote="moto-nicobar" revision="calcite" />
 
-    <!-- QCOM SM8150 / Legacy Stack (los-amogus mirrors) -->
+    <!-- QCOM SM8150 / Legacy Stack (moto-nicobar mirrors) -->
     <project path="hardware/qcom-caf/common" name="platform_hardware_qcom-caf_common"
-        remote="los-amogus" revision="master">
+        remote="moto-nicobar" revision="master">
         <linkfile src="os_pickup_aosp.mk" dest="hardware/qcom/Android.mk" />
         <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/msm8953/Android.bp" />
         <linkfile src="os_pickup.mk" dest="hardware/qcom-caf/msm8953/Android.mk" />
@@ -113,41 +113,41 @@
         <linkfile src="os_pickup.mk" dest="hardware/qcom-caf/sm8850/Android.mk" />
     </project>
     <project path="hardware/qcom/bootctrl" name="platform_hardware_qcom_bootctrl"
-        remote="los-amogus" revision="master" />
+        remote="moto-nicobar" revision="master" />
     <project path="vendor/qcom/opensource/softap" name="android_system_qcom"
-        remote="los-amogus" revision="master" />
+        remote="moto-nicobar" revision="master" />
     <project path="vendor/qcom/opensource/audio/sm8150" name="platform_vendor_qcom_opensource_audio_sm8150"
-        remote="los-amogus" revision="lineage-24.0" />
+        remote="moto-nicobar" revision="lineage-24.0" />
     <project path="vendor/qcom/opensource/audio/st-hal" name="platform_vendor_qcom_opensource_audio_st-hal"
-        remote="los-amogus" revision="master" />
+        remote="moto-nicobar" revision="master" />
     <project path="vendor/qcom/opensource/commonsys/fm" name="platform_vendor_qcom_opensource_fm-commonsys"
-        remote="los-amogus" revision="master" />
+        remote="moto-nicobar" revision="master" />
     <project path="vendor/qcom/opensource/data-ipa-cfg-mgr" name="platform_vendor_qcom_opensource_data-ipa-cfg-mgr"
-        remote="los-amogus" revision="master" />
+        remote="moto-nicobar" revision="master" />
     <project path="vendor/qcom/opensource/data-ipa-cfg-mgr-legacy" name="platform_vendor_qcom_opensource_data-ipa-cfg-mgr-legacy-um"
-        remote="los-amogus" revision="master" />
+        remote="moto-nicobar" revision="master" />
     <project path="vendor/qcom/opensource/dataservices" name="platform_vendor_qcom_opensource_dataservices"
-        remote="los-amogus" revision="master" />
+        remote="moto-nicobar" revision="master" />
     <project path="hardware/qcom/display" name="platform_vendor_qcom_opensource_display_sm8150"
-        remote="los-amogus" revision="lineage-24.0" />
+        remote="moto-nicobar" revision="lineage-24.0" />
     <project path="hardware/qcom/wlan" name="android_hardware_qcom_wlan"
-        remote="los-amogus" revision="lineage-24.0" />
+        remote="moto-nicobar" revision="lineage-24.0" />
     <project path="vendor/qcom/opensource/display-commonsys-intf" name="platform_vendor_qcom_opensource_display-commonsys-intf"
-        remote="los-amogus" revision="master" />
+        remote="moto-nicobar" revision="master" />
     <project path="vendor/qcom/opensource/fwk-detect" name="platform_vendor_qcom_opensource_fwk-detect"
-        remote="los-amogus" revision="master" />
+        remote="moto-nicobar" revision="master" />
     <project path="vendor/qcom/opensource/gps/legacy" name="platform_vendor_qcom_opensource_gps-legacy"
-        remote="los-amogus" revision="master" />
+        remote="moto-nicobar" revision="master" />
     <project path="vendor/qcom/opensource/interfaces" name="platform_vendor_qcom_opensource_interfaces"
-        remote="los-amogus" revision="master" />
+        remote="moto-nicobar" revision="master" />
     <project path="vendor/qcom/opensource/media/sm8150" name="platform_vendor_qcom_opensource_media_sm8150"
-        remote="los-amogus" revision="master" />
+        remote="moto-nicobar" revision="master" />
     <project path="vendor/qcom/opensource/recovery-ext" name="platform_vendor_qcom_opensource_recovery-ext"
-        remote="los-amogus" revision="master" />
+        remote="moto-nicobar" revision="master" />
     <project path="vendor/qcom/opensource/thermal" name="platform_vendor_qcom_opensource_thermal"
-        remote="los-amogus" revision="master" />
+        remote="moto-nicobar" revision="master" />
     <project path="vendor/qcom/opensource/vibrator" name="platform_vendor_qcom_opensource_vibrator"
-        remote="los-amogus" revision="master" />
+        remote="moto-nicobar" revision="master" />
 
     <!-- GApps (MindTheGapps Android 17 / cinnamonbun) -->
     <project path="vendor/gapps" name="MindTheGapps/vendor_gapps"
